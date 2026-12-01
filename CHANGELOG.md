@@ -1,3 +1,6 @@
+## [2.1.56] (2026-12-01)
+- Updated interface versions: 120107, 120105, 120100
+
 ## [2.1.55] (2026-10-13)
 - Updated interface versions: 120105, 120100, 120007
 
